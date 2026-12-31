@@ -28,8 +28,8 @@ This project demonstrates text mining techniques on a sample of IMDB movie revie
 - **Sentiment**: TextBlob predictions matched actual labels in the sample.
 
 ## Files
-- `lab10_kaggle_practice.ipynb`: Jupyter notebook with complete code and analysis.
-- `IMDB Dataset.csv`: Full dataset (large file).
+- `notebook.ipynb`: Jupyter notebook with complete code and analysis.
+- `IMDB Dataset.csv`: Full dataset, not included. Download it from Kaggle and place it next to the notebook.
 - `README.md`: This summary.
 
 ## Tools Used
@@ -38,7 +38,7 @@ This project demonstrates text mining techniques on a sample of IMDB movie revie
 ## How to Run
 1. Install dependencies: `pip install pandas nltk sklearn textblob matplotlib seaborn wordcloud`
 2. Download NLTK data: `nltk.download('stopwords')`, `nltk.download('wordnet')`
-3. Open and run `lab10_kaggle_practice.ipynb` in Jupyter.
+3. Open and run `notebook.ipynb` in Jupyter.
 
 ## Conclusion
 The project successfully applies text mining for sentiment and similarity analysis, providing insights for movie review categorization and recommendations.
